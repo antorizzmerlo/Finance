@@ -1,0 +1,1 @@
+"""Grafici Qt nativi."""
